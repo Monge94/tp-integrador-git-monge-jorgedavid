@@ -17,17 +17,66 @@
             </p>
 
             <div class="actions">
-                <a class="button" href="#objetivos">Ver objetivos</a>
+                <button class="button" id="toggle-objetivos" type="button" aria-expanded="false" aria-controls="objetivos">
+                    Ver objetivos
+                </button>
             </div>
 
-            <div id="objetivos" class="objectives">
-                <h2>Objetivos</h2>
-                <ul>
-                    <li>Crear y organizar un repositorio local.</li>
-                    <li>Registrar cambios mediante commits claros.</li>
-                    <li>Usar ramas y publicar el proyecto en GitHub.</li>
-                </ul>
-            </div>
+            <section id="objetivos" class="objectives" hidden>
+                <h2>Objetivos del proyecto</h2>
+                <p class="objectives-intro">
+                    Este trabajo integra los pasos principales para crear un proyecto,
+                    registrar su evolución y compartirlo usando Git y GitHub.
+                </p>
+                <ol class="objective-list">
+                    <li>
+                        <h3>Organizar el proyecto</h3>
+                        <p>
+                            Crear un repositorio local con una estructura clara: archivos de
+                            documentación en la raíz y el sitio web dentro de la carpeta
+                            <code>proyecto/</code>.
+                        </p>
+                    </li>
+                    <li>
+                        <h3>Registrar la evolución</h3>
+                        <p>
+                            Consultar el estado con <code>git status</code>, preparar los
+                            archivos con <code>git add</code> y guardar avances con commits
+                            descriptivos que permitan entender cada cambio.
+                        </p>
+                    </li>
+                    <li>
+                        <h3>Trabajar con ramas</h3>
+                        <p>
+                            Crear una rama para realizar una mejora de forma separada,
+                            modificar la documentación y proponer su integración mediante
+                            una pull request.
+                        </p>
+                    </li>
+                    <li>
+                        <h3>Publicar y colaborar</h3>
+                        <p>
+                            Conectar el repositorio local con GitHub, publicar las ramas,
+                            crear una issue para describir una tarea y fusionar la pull
+                            request en la rama principal.
+                        </p>
+                    </li>
+                    <li>
+                        <h3>Documentar la entrega</h3>
+                        <p>
+                            Explicar el propósito y la estructura del proyecto en el
+                            README, y registrar en ENTREGA los comandos utilizados,
+                            el proceso y los enlaces de GitHub.
+                        </p>
+                    </li>
+                </ol>
+            </section>
+
+            <section class="guide-link" aria-labelledby="guide-title">
+                <h2 id="guide-title">Guía de Git y GitHub</h2>
+                <p>Consultá los comandos y pasos principales utilizados para versionar y publicar este proyecto.</p>
+                <a class="button button-secondary" href="../docs/guia-git-github.html">Abrir la guía</a>
+            </section>
 
             <p class="note">Proyecto realizado con HTML5 y CSS3.</p>
 
@@ -36,5 +85,16 @@
             </footer>
         </section>
     </main>
+    <script>
+        const objectivesButton = document.querySelector("#toggle-objetivos");
+        const objectives = document.querySelector("#objetivos");
+
+        objectivesButton.addEventListener("click", () => {
+            const isExpanded = objectivesButton.getAttribute("aria-expanded") === "true";
+            objectives.hidden = isExpanded;
+            objectivesButton.setAttribute("aria-expanded", String(!isExpanded));
+            objectivesButton.textContent = isExpanded ? "Ver objetivos" : "Ocultar objetivos";
+        });
+    </script>
 </body>
 </html>

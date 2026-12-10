@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guía práctica de los comandos Git y el flujo de trabajo utilizados en el proyecto.">
+    <title>Guía de Git y GitHub | Mi Proyecto Digital</title>
+    <link rel="stylesheet" href="guia.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="back-link" href="../proyecto/index.html">Volver al proyecto</a>
+        <p class="eyebrow">Documentación del proyecto</p>
+        <h1>Guía breve de Git y GitHub</h1>
+        <p class="lead">
+            Un resumen práctico del flujo de trabajo usado para crear, versionar y publicar este proyecto.
+        </p>
+    </header>
+
+    <main class="guide">
+        <nav class="contents" aria-label="Contenido de la guía">
+            <h2>En esta guía</h2>
+            <ol>
+                <li><a href="#estado">Revisar el estado</a></li>
+                <li><a href="#commits">Registrar cambios</a></li>
+                <li><a href="#ramas">Trabajar con ramas</a></li>
+                <li><a href="#github">Publicar e integrar</a></li>
+            </ol>
+        </nav>
+
+        <section id="estado" class="guide-section">
+            <h2>1. Revisar el estado y el historial</h2>
+            <p>Ejecutá estos comandos desde la carpeta raíz del repositorio para ver los cambios, commits, ramas y remoto:</p>
+            <pre><code>git status
+git log --oneline
+git branch
+git remote -v</code></pre>
+            <ul>
+                <li><code>git status</code> muestra la rama actual y los archivos modificados.</li>
+                <li><code>git log --oneline</code> muestra el historial de forma compacta.</li>
+                <li><code>git branch</code> lista las ramas locales.</li>
+                <li><code>git remote -v</code> muestra los repositorios remotos configurados.</li>
+            </ul>
+        </section>
+
+        <section id="commits" class="guide-section">
+            <h2>2. Registrar cambios</h2>
+            <p>Prepará los archivos relacionados con el cambio y guardalos en un commit con un mensaje claro:</p>
+            <pre><code>git add README.md
+git commit -m "Describir el cambio realizado"</code></pre>
+            <p>Los mensajes descriptivos ayudan a entender la evolución del proyecto cuando se revisa el historial.</p>
+        </section>
+
+        <section id="ramas" class="guide-section">
+            <h2>3. Trabajar con una rama</h2>
+            <p>Creá una rama para realizar una mejora sin modificar directamente la rama principal:</p>
+            <pre><code>git switch -c nombre-de-la-mejora
+git add archivo-modificado
+git commit -m "Describir la mejora"
+git push -u origin nombre-de-la-mejora</code></pre>
+        </section>
+
+        <section id="github" class="guide-section">
+            <h2>4. Publicar e integrar cambios</h2>
+            <p>En GitHub, abrí una pull request desde la rama de trabajo hacia <code>main</code>. Después de revisarla y fusionarla, actualizá tu copia local:</p>
+            <pre><code>git switch main
+git pull origin main
+git status</code></pre>
+            <p>Antes de entregar, comprobá que el repositorio esté sincronizado y que no queden cambios locales pendientes.</p>
+        </section>
+
+        <a class="back-link bottom-link" href="../proyecto/index.html">Volver a la página del proyecto</a>
+    </main>
+
+    <footer class="site-footer">
+        Guía elaborada para el Trabajo Práctico Integrador de Git y GitHub.
+    </footer>
+</body>
+</html>

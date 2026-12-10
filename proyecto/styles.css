@@ -61,10 +61,32 @@ h1 {
     display: inline-block;
     padding: 12px 18px;
     border-radius: 8px;
+    border: 0;
     color: #ffffff;
     background: var(--primary);
     text-decoration: none;
     font-weight: 700;
+    font: inherit;
+    cursor: pointer;
+    transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.button:hover {
+    background: #174bd1;
+    transform: translateY(-1px);
+}
+
+.button:focus-visible {
+    outline: 3px solid #9bb8ff;
+    outline-offset: 3px;
+}
+
+.button-secondary {
+    background: var(--dark);
+}
+
+.button-secondary:hover {
+    background: #2b3b5b;
 }
 
 .objectives {
@@ -72,9 +94,60 @@ h1 {
     padding-top: 18px;
 }
 
-.objectives li {
-    margin: 8px 0;
+.objectives[hidden] {
+    display: none;
+}
+
+.objectives-intro {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.objective-list {
+    display: grid;
+    gap: 16px;
+    padding-left: 24px;
+}
+
+.objective-list li {
+    padding-left: 6px;
+}
+
+.objective-list h3 {
+    margin: 0 0 6px;
+    font-size: 1.05rem;
+}
+
+.objective-list p {
+    margin: 0;
+    color: var(--muted);
     line-height: 1.5;
+}
+
+code {
+    padding: 2px 5px;
+    border-radius: 4px;
+    background: #eef4ff;
+    color: var(--primary);
+    font-size: 0.9em;
+}
+
+.guide-link {
+    margin-top: 28px;
+    padding: 20px;
+    border-radius: 12px;
+    background: #f5f8ff;
+}
+
+.guide-link h2 {
+    margin: 0 0 8px;
+    font-size: 1.2rem;
+}
+
+.guide-link p {
+    margin: 0 0 16px;
+    color: var(--muted);
+    line-height: 1.6;
 }
 
 footer {
