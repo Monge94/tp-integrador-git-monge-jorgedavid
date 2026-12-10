@@ -9,8 +9,8 @@
 ## Enlaces
 
 - Repositorio de GitHub: https://github.com/Monge94/tp-integrador-git-monge-jorgedavid
-- Issue: Pendiente
-- Pull request: Pendiente
+- Issue: https://github.com/Monge94/tp-integrador-git-monge-jorgedavid/issues/1
+- Pull request: https://github.com/Monge94/tp-integrador-git-monge-jorgedavid/pull/2
 
 ## Comandos principales utilizados
 
