@@ -29,12 +29,10 @@
 
 ## Descripción del proceso
 
-Se creó una carpeta de trabajo y se inicializó Git para organizar el proyecto. Luego se diseñó una landing page básica con HTML y CSS dentro de la carpeta `proyecto`. Los cambios se dividieron en commits claros para conservar un historial fácil de revisar. Después se creó la rama principal, se publicó el repositorio público en GitHub y se completó la documentación. La mejora documental se realizará en una rama de trabajo vinculada con una issue. Finalmente se abrirá una pull request para integrar los cambios y actualizar la rama principal mediante pull.
+Se creó una carpeta de trabajo y se inicializó Git para organizar el proyecto. Luego se diseñó una landing page básica con HTML y CSS dentro de la carpeta proyecto. Los cambios se registraron en commits claros. El repositorio público se publicó en GitHub y se creó la issue #1 para proponer una mejora de documentación. Para resolverla, se creó y utilizó la rama mejora-readme, donde se agregó al README una instrucción para ejecutar el proyecto localmente. Después se abrió la pull request #2, vinculada con la issue, y se fusionó en main. Finalmente, se actualizó el repositorio local con git pull y se completó este archivo con los enlaces de entrega.
 
 ## Dificultades encontradas
 
-El entorno no contaba con GitHub CLI instalado y el repositorio todavía no estaba creado en GitHub. Por ello, la publicación se completará desde el flujo web o después de autenticar una herramienta de línea de comandos; los enlaces finales se agregan al archivo de entrega una vez creados.
-
-## Reflexión final
+Al principio, el repositorio todavía no estaba creado en GitHub. Se resolvió creando el repositorio público y conectándolo con el repositorio local mediante git remote add origin. Luego se publicaron las ramas main y mejora-readme, se creó la issue #1 y se integró la mejora mediante la pull request #2.## Reflexión final
 
 Este trabajo permitió comprender cómo organizar archivos, registrar cambios con commits y utilizar ramas para trabajar de forma ordenada. También permitió valorar la importancia de la documentación y de publicar un proyecto de manera pública y trazable.
