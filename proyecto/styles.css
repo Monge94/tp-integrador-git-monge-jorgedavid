@@ -81,3 +81,19 @@ footer {
     margin-top: 30px;
     color: var(--muted);
 }
+
+.note {
+    margin-top: 24px;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+@media (max-width: 600px) {
+    .card {
+        padding: 28px 20px;
+    }
+
+    h1 {
+        font-size: 2.4rem;
+    }
+}
