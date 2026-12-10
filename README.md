@@ -4,6 +4,12 @@
 
 Este repositorio contiene una landing page sencilla creada con HTML y CSS para practicar la organización de archivos y la publicación de un proyecto digital. La página presenta el nombre del autor, una breve descripción y una sección de objetivos.
 
+## Tecnologías utilizadas
+
+- HTML5 para la estructura semántica.
+- CSS3 para el diseño visual y la adaptación a dispositivos.
+- Git y GitHub para el control de versiones y la colaboración.
+
 ## Objetivo
 
 Organizar y documentar un proyecto web básico mientras se aplica un flujo de trabajo con Git y GitHub: inicialización, commits, ramas, publicación, issues y pull requests.
