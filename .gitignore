@@ -1,0 +1,7 @@
+# Archivos temporales de sistemas operativos
+Thumbs.db
+.DS_Store
+
+# Archivos temporales de editores
+.vscode/
+*.tmp
