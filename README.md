@@ -28,3 +28,7 @@ Jorge David Monge
 ## Estado del proyecto
 
 Proyecto finalizado para la entrega; pendiente de completar los enlaces públicos de GitHub en `ENTREGA.md`.
+
+## Ejecución local
+
+Abrir `proyecto/index.html` directamente en un navegador o publicar la carpeta `proyecto` con cualquier servidor web estático.
