@@ -27,8 +27,7 @@ Jorge David Monge
 
 ## Estado del proyecto
 
-Proyecto finalizado para la entrega; pendiente de completar los enlaces públicos de GitHub en `ENTREGA.md`.
-
+Proyecto finalizado y publicado en GitHub. La issue y la pull request de mejora fueron creadas y la pull request fue integrada en main.
 ## Ejecución local
 
 Abrir `proyecto/index.html` directamente en un navegador o publicar la carpeta `proyecto` con cualquier servidor web estático.
